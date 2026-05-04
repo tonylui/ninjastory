@@ -1,0 +1,14 @@
+[gd_resource type="TileSet" format=3]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1"]
+texture = null
+texture_lines = Vector2i(0, 0)
+tile_size = Vector2i(32, 32)
+separation = Vector2i(0, 0)
+monochrome = true
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tile"]
+size = Vector2(32, 32)
+
+[resource]
+tile_size = Vector2i(32, 32)
